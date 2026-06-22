@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redação 1000 — Guia da Redação do ENEM | Prof. Ronaldo Figueiredo</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300..800&family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root{
+  --ink:#16243d; --ink2:#34425d; --accent:#d8472b; --accent-d:#b5371f; --accent-t:#fbe9e2;
+  --cream:#f7f3ec; --paper:#ffffff; --muted:#6c7486; --line:#e7e1d6; --good:#1d7a58; --gold:#bd8a2c;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Inter',system-ui,sans-serif; color:var(--ink); background:var(--paper);
+  line-height:1.6; -webkit-font-smoothing:antialiased;
+}
+.serif{font-family:'Source Serif 4',Georgia,serif;}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px;}
+section{padding:64px 0;}
+.eyebrow{font-weight:800;font-size:.78rem;letter-spacing:3px;text-transform:uppercase;color:var(--accent-d);}
+h2{font-family:'Source Serif 4',serif;font-weight:740;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.12;letter-spacing:-.5px;margin:10px 0 8px;}
+.sub{color:var(--ink2);font-size:1.08rem;max-width:680px;}
+.center{text-align:center;}
+.center .sub{margin-left:auto;margin-right:auto;}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;font-weight:800;
+  font-size:1.12rem;padding:18px 36px;border-radius:12px;text-decoration:none;border:none;cursor:pointer;
+  box-shadow:0 10px 24px rgba(216,71,43,.28);transition:transform .12s ease, box-shadow .12s ease;}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(216,71,43,.34);}
+.btn small{display:block;font-weight:600;font-size:.74rem;opacity:.9;letter-spacing:.3px;margin-top:1px;}
+.btn-wide{padding:20px 44px;font-size:1.18rem;}
+.cta-note{font-size:.86rem;color:var(--muted);margin-top:12px;}
+
+/* logo */
+.brand{display:inline-flex;align-items:center;gap:11px;}
+.lbadge{width:46px;height:46px;border-radius:12px;background:var(--ink);position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0;}
+.lbadge:after{content:"";position:absolute;inset:4px;border:1px solid var(--accent);border-radius:8px;}
+.lrf{font-family:'Source Serif 4',serif;font-weight:640;font-size:22px;color:var(--cream);line-height:1;letter-spacing:-.5px;z-index:1;}
+.lrule{width:16px;height:2px;background:var(--accent);border-radius:1px;margin-top:2px;z-index:1;}
+.lname{font-family:'Source Serif 4',serif;font-weight:660;font-size:1.05rem;color:var(--ink);line-height:1.05;}
+.ltag{font-size:.62rem;font-weight:700;letter-spacing:1.4px;color:var(--muted);text-transform:uppercase;margin-top:2px;}
+
+/* top bar */
+.topbar{border-bottom:1px solid var(--line);padding:14px 0;position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);z-index:50;}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;}
+.topcta{background:var(--ink);color:#fff;font-weight:700;font-size:.92rem;padding:11px 20px;border-radius:9px;text-decoration:none;}
+
+/* hero */
+.hero{background:linear-gradient(180deg,#fbfaf6 0%,#fff 100%);padding:62px 0 56px;}
+.hero .wrap{display:flex;gap:46px;align-items:center;flex-wrap:wrap;}
+.hero-l{flex:1 1 380px;}
+.hero h1{font-family:'Source Serif 4',serif;font-weight:760;font-size:clamp(2rem,5.2vw,3.15rem);line-height:1.06;letter-spacing:-1px;margin:12px 0 16px;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero .lead{font-size:1.15rem;color:var(--ink2);margin-bottom:26px;max-width:540px;}
+.hero-r{flex:1 1 300px;display:flex;justify-content:center;}
+.trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:.84rem;color:var(--muted);font-weight:600;}
+.trust span{display:inline-flex;align-items:center;gap:6px;}
+.tick{color:var(--good);font-weight:800;}
+
+/* faux cover */
+.cover{width:300px;max-width:80vw;aspect-ratio:1/1.414;background:var(--cream);border-radius:10px;position:relative;
+  box-shadow:0 30px 60px rgba(22,36,61,.22);padding:30px 26px;overflow:hidden;transform:rotate(-2deg);}
+.cover .cbar{position:absolute;left:0;top:0;bottom:0;width:14px;background:var(--accent);}
+.cover .ceb{font-weight:800;font-size:.6rem;letter-spacing:2px;color:var(--accent-d);text-transform:uppercase;}
+.cover .ct{font-family:'Source Serif 4',serif;font-weight:740;font-size:2rem;color:var(--ink);line-height:1;margin-top:10px;}
+.cover .cbig{font-family:'Inter',sans-serif;font-weight:800;font-size:5.4rem;color:var(--accent);line-height:.82;letter-spacing:-4px;margin:2px 0 0 -3px;}
+.cover .cs{font-size:.74rem;color:var(--ink2);margin-top:12px;line-height:1.35;}
+.cover .crule{width:46px;height:3px;background:var(--accent);margin:14px 0;}
+.cover .cl{font-size:.66rem;color:var(--ink2);padding-left:13px;position:relative;margin-bottom:5px;}
+.cover .cl:before{content:"";position:absolute;left:0;top:5px;width:5px;height:5px;background:var(--accent);border-radius:1px;}
+.cover .cfoot{position:absolute;left:26px;bottom:22px;display:flex;align-items:center;gap:8px;}
+.cover .cfoot .mini{width:30px;height:30px;border-radius:8px;background:var(--ink);position:relative;display:flex;align-items:center;justify-content:center;}
+.cover .cfoot .mini:after{content:"";position:absolute;inset:3px;border:.5px solid var(--accent);border-radius:5px;}
+.cover .cfoot .mini span{font-family:'Source Serif 4',serif;font-weight:640;font-size:13px;color:var(--cream);z-index:1;}
+.cover .cfoot .cn{font-family:'Source Serif 4',serif;font-weight:660;font-size:.72rem;color:var(--ink);}
+
+/* problem */
+.pain{background:var(--ink);color:#eef0f4;}
+.pain h2{color:#fff;}
+.pain .sub{color:#b9c0cc;}
+.paingrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px;}
+.paincard{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:18px 20px;}
+.paincard .x{color:var(--accent);font-weight:800;font-size:1.1rem;}
+.paincard p{color:#d7dce4;font-size:.98rem;margin-top:4px;}
+
+/* what's inside */
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px;}
+.fcard{border:1px solid var(--line);border-radius:13px;padding:20px 22px;background:#fff;}
+.fcard .fn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9px;background:var(--accent-t);color:var(--accent-d);font-weight:800;font-size:1rem;margin-bottom:10px;}
+.fcard h3{font-family:'Source Serif 4',serif;font-weight:700;font-size:1.16rem;color:var(--ink);margin-bottom:4px;}
+.fcard p{color:var(--ink2);font-size:.96rem;}
+.badge2026{display:inline-flex;align-items:center;gap:8px;background:var(--accent-t);color:var(--accent-d);font-weight:800;
+  font-size:.82rem;padding:9px 16px;border-radius:30px;margin-top:8px;}
+
+/* for whom */
+.whom{background:#fbfaf6;}
+.whomlist{display:flex;flex-direction:column;gap:12px;margin-top:24px;max-width:680px;}
+.whomlist li{list-style:none;display:flex;gap:12px;align-items:flex-start;font-size:1.05rem;color:var(--ink2);}
+.whomlist .ck{color:var(--good);font-weight:800;font-size:1.15rem;line-height:1.4;}
+
+/* author */
+.author .wrap{display:flex;gap:34px;align-items:center;flex-wrap:wrap;}
+.author-card{background:var(--ink);border-radius:18px;padding:34px 30px;flex:1 1 280px;color:#fff;}
+.author-card .brand .lname{color:#fff;}
+.author-card .brand .ltag{color:#aeb4c0;}
+.author-card .brand .lbadge{background:var(--cream);}
+.author-card .brand .lrf{color:var(--ink);}
+.author-txt{flex:1 1 380px;}
+.author-txt p{color:var(--ink2);font-size:1.05rem;margin-top:10px;}
+
+/* offer */
+.offer{background:var(--ink);color:#fff;}
+.offerbox{background:#fff;color:var(--ink);max-width:560px;margin:34px auto 0;border-radius:20px;padding:40px 36px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.3);}
+.offerbox h3{font-family:'Source Serif 4',serif;font-weight:740;font-size:1.6rem;margin-bottom:6px;}
+.stack{text-align:left;max-width:380px;margin:22px auto;display:flex;flex-direction:column;gap:10px;}
+.stack li{list-style:none;display:flex;gap:10px;font-size:.98rem;color:var(--ink2);}
+.stack .ck{color:var(--good);font-weight:800;}
+.price{margin:22px 0 6px;}
+.price .old{color:var(--muted);text-decoration:line-through;font-size:1.1rem;}
+.price .new{font-family:'Source Serif 4',serif;font-weight:780;font-size:3.2rem;color:var(--accent);line-height:1;}
+.price .par{color:var(--muted);font-size:.92rem;margin-top:4px;}
+.pay{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px;font-size:.78rem;color:var(--muted);font-weight:600;}
+.pay span{border:1px solid var(--line);border-radius:6px;padding:4px 10px;}
+
+/* guarantee */
+.guar{background:var(--good);color:#fff;border-radius:16px;padding:26px 30px;margin-top:30px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;}
+.guar .seal{font-size:2.4rem;}
+.guar h3{font-family:'Source Serif 4',serif;font-weight:720;font-size:1.3rem;}
+.guar p{color:#e6f3ee;font-size:.98rem;margin-top:3px;}
+
+/* faq */
+.faq details{border:1px solid var(--line);border-radius:12px;padding:4px 20px;margin-bottom:12px;background:#fff;}
+.faq summary{font-weight:700;font-size:1.05rem;padding:16px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;color:var(--ink);}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary:after{content:"+";color:var(--accent);font-weight:800;font-size:1.4rem;}
+.faq details[open] summary:after{content:"–";}
+.faq details p{color:var(--ink2);padding:0 0 18px;font-size:.99rem;}
+
+/* final */
+.final{background:linear-gradient(180deg,#fff,#fbfaf6);text-align:center;}
+
+/* footer */
+footer{background:var(--ink);color:#aeb4c0;padding:34px 0;font-size:.84rem;}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;}
+footer .brand .lname{color:#fff;}
+footer .brand .lbadge{background:rgba(255,255,255,.08);}
+footer .dis{max-width:420px;line-height:1.5;}
+
+@media (max-width:720px){
+  section{padding:48px 0;}
+  .paingrid,.feat{grid-template-columns:1fr;}
+  .hero .wrap{gap:30px;}
+  .cover{transform:rotate(0deg);}
+  .topcta{display:none;}
+  .author .wrap{gap:22px;}
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar"><div class="wrap">
+  <div class="brand">
+    <div class="lbadge"><span class="lrf">RF</span><span class="lrule"></span></div>
+    <div><div class="lname">Redação 1000</div><div class="ltag">Prof. Ronaldo Figueiredo</div></div>
+  </div>
+  <a href="#comprar" class="topcta">Quero o guia →</a>
+</div></div>
+
+<!-- HERO -->
+<header class="hero"><div class="wrap">
+  <div class="hero-l">
+    <span class="eyebrow">Guia completo · ENEM 2026</span>
+    <h1>Escreva a redação que o ENEM quer — e pare de perder pontos <em>à toa</em>.</h1>
+    <p class="lead">O passo a passo, atualizado para a correção de 2026, que te leva da folha em branco a uma redação nota alta: estrutura, repertório que pontua e a proposta de intervenção completa.</p>
+    <a href="#comprar" class="btn btn-wide">Quero dominar a redação <small>Acesso imediato · R$ 27</small></a>
+    <div class="trust">
+      <span><span class="tick">✓</span> Atualizado para 2026</span>
+      <span><span class="tick">✓</span> Acesso imediato</span>
+      <span><span class="tick">✓</span> Garantia de 7 dias</span>
+    </div>
+  </div>
+  <div class="hero-r">
+    <div class="cover">
+      <div class="cbar"></div>
+      <div class="ceb">Guia completo · ENEM 2026</div>
+      <div class="ct">Redação</div>
+      <div class="cbig">1000</div>
+      <div class="cs">O passo a passo da redação dissertativo-argumentativa.</div>
+      <div class="crule"></div>
+      <div class="cl">As 5 competências</div>
+      <div class="cl">Estrutura parágrafo a parágrafo</div>
+      <div class="cl">Redação-modelo comentada</div>
+      <div class="cfoot"><div class="mini"><span>RF</span></div><div class="cn">Prof. Ronaldo Figueiredo</div></div>
+    </div>
+  </div>
+</div></header>
+
+<!-- PAIN -->
+<section class="pain"><div class="wrap">
+  <span class="eyebrow" style="color:#f0a;color:var(--accent)">O ponto que mais derruba nota</span>
+  <h2>A redação é onde a maioria perde a vaga — e não precisa ser assim.</h2>
+  <p class="sub">Não é falta de inteligência. É falta de método. Veja se algum destes é você:</p>
+  <div class="paingrid">
+    <div class="paincard"><span class="x">✕</span><p>Você sabe o conteúdo, mas <strong>trava na hora de estruturar</strong> o texto e encarar a folha em branco.</p></div>
+    <div class="paincard"><span class="x">✕</span><p>Decorou frases prontas — e <strong>em 2026 o "repertório de bolso" derruba a nota</strong> em vez de ajudar.</p></div>
+    <div class="paincard"><span class="x">✕</span><p>Sua <strong>proposta de intervenção fica vaga</strong> e você perde os pontos mais fáceis da prova.</p></div>
+    <div class="paincard"><span class="x">✕</span><p>Você treina, mas <strong>não sabe se está melhorando</strong> porque ninguém corrige com critério.</p></div>
+  </div>
+</div></section>
+
+<!-- WHAT'S INSIDE -->
+<section><div class="wrap">
+  <div class="center">
+    <span class="eyebrow">O que você vai dominar</span>
+    <h2>Tudo o que leva à nota máxima, num só guia</h2>
+    <p class="sub">Conteúdo direto ao ponto, sem enrolação — do básico da estrutura ao detalhe que separa a redação boa da nota 1.000.</p>
+    <div class="badge2026">★ Atualizado para a correção mais exigente de 2026</div>
+  </div>
+  <div class="feat">
+    <div class="fcard"><div class="fn">1</div><h3>As 5 competências sem mistério</h3><p>Você passa a saber exatamente onde estão os pontos — e o que a banca premia e penaliza em cada uma.</p></div>
+    <div class="fcard"><div class="fn">2</div><h3>Estrutura parágrafo a parágrafo</h3><p>Da introdução à conclusão: nunca mais olhar pra folha sem saber por onde começar.</p></div>
+    <div class="fcard"><div class="fn">3</div><h3>Repertório que realmente pontua</h3><p>Como usar referências de verdade — e fugir da armadilha do "repertório de bolso" que a banca penaliza em 2026.</p></div>
+    <div class="fcard"><div class="fn">4</div><h3>A proposta de intervenção em 5 elementos</h3><p>A parte que mais gente erra, destrinchada para você garantir os pontos da competência 5.</p></div>
+    <div class="fcard"><div class="fn">5</div><h3>Redação-modelo comentada linha a linha</h3><p>Veja a técnica funcionando num texto real, com o porquê de cada escolha explicado.</p></div>
+    <div class="fcard"><div class="fn">6</div><h3>10 temas para treinar + ficha de correção</h3><p>Pratique como na prova e corrija suas próprias redações com critério de banca.</p></div>
+  </div>
+  <div class="center" style="margin-top:26px;"><p class="sub" style="font-weight:600;color:var(--ink);">+ Bônus: plano de treino de 30 dias para sair do zero a um texto consistente.</p></div>
+</div></section>
+
+<!-- FOR WHOM -->
+<section class="whom"><div class="wrap">
+  <span class="eyebrow">Pra quem é</span>
+  <h2>Feito para quem vai encarar o ENEM</h2>
+  <ul class="whomlist">
+    <li><span class="ck">✓</span><div>Estudantes do ensino médio que vão prestar o ENEM e querem garantir uma boa nota na redação.</div></li>
+    <li><span class="ck">✓</span><div>Quem está começando do zero e precisa de uma base sólida e organizada.</div></li>
+    <li><span class="ck">✓</span><div>Quem já treina, mas empaca na nota e não sabe o que está faltando.</div></li>
+    <li><span class="ck">✓</span><div>Quem prefere um método claro a ficar caçando dica solta na internet.</div></li>
+  </ul>
+</div></section>
+
+<!-- AUTHOR -->
+<section class="author"><div class="wrap">
+  <div class="author-card">
+    <div class="brand">
+      <div class="lbadge"><span class="lrf">RF</span><span class="lrule"></span></div>
+      <div><div class="lname">Prof. Ronaldo Figueiredo</div><div class="ltag">Língua Portuguesa · Redação</div></div>
+    </div>
+  </div>
+  <div class="author-txt">
+    <span class="eyebrow">Quem escreveu</span>
+    <h2 style="font-size:clamp(1.5rem,3.5vw,2rem);">De um professor de sala de aula</h2>
+    <p>Professor de Língua Portuguesa e Produção de Texto, formado em Letras. Este guia reúne, de forma organizada, o método que ele usa em sala para preparar alunos para a redação do ENEM — sem teoria solta e sem fórmula decorada que a banca já não aceita mais.</p>
+  </div>
+</div></section>
+
+<!-- OFFER -->
+<section class="offer" id="comprar"><div class="wrap center">
+  <span class="eyebrow" style="color:var(--accent)">Comece agora</span>
+  <h2 style="color:#fff;">Garanta o seu Redação 1000</h2>
+  <div class="offerbox">
+    <h3>Tudo o que você recebe</h3>
+    <ul class="stack">
+      <li><span class="ck">✓</span> Guia completo <strong>Redação 1000</strong> (PDF, pronto para estudar no celular ou imprimir)</li>
+      <li><span class="ck">✓</span> Redação-modelo comentada linha a linha</li>
+      <li><span class="ck">✓</span> 10 temas para treinar + ficha de correção</li>
+      <li><span class="ck">✓</span> Bônus: plano de treino de 30 dias</li>
+      <li><span class="ck">✓</span> Atualizado para a correção de 2026</li>
+    </ul>
+    <div class="price">
+      <div class="old">de R$ 47</div>
+      <div class="new">R$ 27</div>
+      <div class="par">pagamento único · à vista</div>
+    </div>
+    <a href="#" class="btn btn-wide">Quero meu guia agora <small>Acesso imediato por e-mail</small></a>
+    <div class="pay"><span>Pix</span><span>Cartão</span><span>Boleto</span></div>
+    <p class="cta-note">Pagamento 100% seguro · Entrega automática após a compra</p>
+  </div>
+
+  <div class="guar">
+    <div class="seal">🛡️</div>
+    <div>
+      <h3>Garantia incondicional de 7 dias</h3>
+      <p>Comprou, não era pra você? É só pedir o reembolso em até 7 dias e devolvemos 100% do valor. O risco é todo meu.</p>
+    </div>
+  </div>
+
+
+</div></section>
+
+<!-- FAQ -->
+<section><div class="wrap" style="max-width:780px;">
+  <div class="center"><span class="eyebrow">Dúvidas</span><h2>Perguntas frequentes</h2></div>
+  <div class="faq" style="margin-top:30px;">
+    <details><summary>Como eu recebo o material?</summary><p>Logo após a compra, o acesso é liberado automaticamente no seu e-mail. É um PDF que você baixa e estuda quando e onde quiser.</p></details>
+    <details><summary>Serve para qual série?</summary><p>Para qualquer estudante que vai prestar o ENEM — do 1º ao 3º ano do ensino médio, ou quem já terminou e vai encarar a prova.</p></details>
+    <details><summary>O conteúdo está atualizado?</summary><p>Sim. O guia foi preparado para a correção de 2026, incluindo o que mudou na forma como a banca avalia o repertório e a proposta de intervenção.</p></details>
+    <details><summary>Quais as formas de pagamento?</summary><p>Pix, cartão de crédito e boleto.</p></details>
+    <details><summary>Preciso imprimir?</summary><p>Não. Dá para estudar tudo pelo celular ou computador. Mas, se preferir, o guia foi diagramado para ficar ótimo impresso também.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Se não for o que esperava, peça o reembolso e devolvemos todo o valor, sem burocracia.</p></details>
+  </div>
+</div></section>
+
+<!-- FINAL CTA -->
+<section class="final"><div class="wrap">
+  <span class="eyebrow">A reta final já começou</span>
+  <h2>A prova é em novembro. Cada semana conta.</h2>
+  <p class="sub" style="margin-bottom:28px;">Quanto antes você dominar a estrutura da redação, mais tranquila fica a reta final — e mais tempo você ganha para treinar de verdade.</p>
+  <a href="#" class="btn btn-wide">Começar agora por R$ 27 <small>Garantia de 7 dias · risco zero</small></a>
+</div></section>
+
+<!-- FOOTER -->
+<footer><div class="wrap">
+  <div class="brand">
+    <div class="lbadge"><span class="lrf">RF</span><span class="lrule"></span></div>
+    <div><div class="lname">Redação 1000</div><div class="ltag">Prof. Ronaldo Figueiredo</div></div>
+  </div>
+  <div class="dis">Material autoral © Prof. Ronaldo Figueiredo. Este produto é um material de estudo e não garante aprovação ou nota específica — os resultados dependem da dedicação de cada estudante.</div>
+</div></footer>
+
+</body>
+</html>
